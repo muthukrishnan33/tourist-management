@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Booking</title>
+
+    <link rel="stylesheet" href="booking.css">
+<link rel="stylesheet" href="../shared/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">📍</div>
+
+        <nav class="nav-links">
+            <a href="../home/home.html">Home</a>
+            <a href="#">Service</a>
+            <a href="#">Contact</a>
+            <a href="#">About</a>
+        </nav>
+
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="text" placeholder="Search">
+        </div>
+
+        <div class="profile">👤⚙️</div>
+
+    </header>
+
+
+    <!-- Main Booking Section -->
+    <main class="booking-container">
+
+        <!-- Destination Information -->
+        <section class="destination-info">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+                 alt="Kodaikanal">
+
+            <h1>Kodaikanal</h1>
+
+            <h3>Queen of the Hills</h3>
+
+            <p>
+                Experience the beauty of Kodaikanal with
+                peaceful hills, cool climate and scenic views.
+            </p>
+
+            <!-- Package Includes -->
+            <div class="includes">
+
+                <h2>Package Includes</h2>
+
+                <p>✓ Vehicle</p>
+                <p>✓ Food</p>
+                <p>✓ Accommodation</p>
+                <p>✓ Sightseeing</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Booking Form -->
+        <section class="booking-form">
+
+            <h2>Book Your Trip</h2>
+
+            <form id="bookingForm">
+
+                <label>Travel Date</label>
+                <select id="travelDate" required style="width:100%;padding:12px"></select>
+
+
+                <label>Number of Travellers</label>
+
+                <div class="traveller-counter">
+
+                    <button type="button" id="decrease">−</button>
+
+                    <input type="number" id="travellerCount" value="1" min="1" max="500" aria-label="Travellers" style="width:90px;padding:8px;text-align:center">
+
+                    <button type="button" id="increase">+</button>
+
+                </div>
+
+
+                <div class="price-box">
+
+                    <h3>Package Price</h3>
+
+                    <h1>₹999 <small>/ Person</small></h1>
+
+                    <h3>Total Amount: <span id="totalPrice">₹999</span></h3>
+
+                </div>
+
+                <button type="submit" class="book-btn">
+                    Book Now
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script src="../shared/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<aside class="sidebar">
+<h2>Travel Admin</h2>
+<nav>
+<a href="#" class="active">Dashboard</a>
+<a href="#bookings">Bookings</a>
+<a href="#customers">Customers</a>
+<a href="#places">Places</a>
+<a href="#" id="logout">Logout</a>
+</nav>
+</aside>
+<main class="main-content">
+<header class="topbar"><h1>Dashboard</h1><p>Welcome, Admin</p></header>
+<section class="summary-cards">
+<div class="card"><h3>Total Bookings</h3><p id="total">0</p></div>
+<div class="card"><h3>Total Customers</h3><p id="customerCount">0</p></div>
+<div class="card"><h3>Confirmed</h3><p id="booked">0</p></div>
+<div class="card"><h3>Rejected</h3><p id="rejected">0</p></div>
+<div class="card"><h3>Trips Completed</h3><p id="finished">0</p></div>
+<div class="card"><h3>Revenue (Simulated)</h3><p id="revenue">0</p></div>
+</section>
+<section class="booking-section" id="bookings">
+<h2>Customer Bookings</h2>
+<form id="filters">
+<input name="destination" placeholder="Destination">
+<input name="email" placeholder="Email">
+<input name="date" type="date" aria-label="Travel date">
+<select name="status" aria-label="Status"><option value="">All statuses</option><option>Pending</option><option>Booked</option><option>Rejected</option><option>Trip Finished</option></select>
+<button>Search</button> <button type="reset">Clear</button>
+</form>
+<div class="scroll"><table>
+<thead><tr><th>Booking ID</th><th>Customer</th><th>Email ID</th><th>Destination</th><th>Date</th><th>Persons</th><th>Amount</th><th>Payment</th><th>Status</th><th>Actions</th></tr></thead>
+<tbody id="bookingTable"></tbody>
+</table></div>
+<p><button id="prev">Previous</button> <span id="pageInfo"></span> <button id="next">Next</button></p>
+</section>
+<section class="booking-section" id="customers">
+<h2>Customers</h2>
+<div class="scroll"><table>
+<thead><tr><th>Name</th><th>Email</th><th>Joined</th><th>History</th></tr></thead>
+<tbody id="customerTable"></tbody>
+</table></div>
+</section>
+<section class="booking-section" id="places">
+<h2>Places</h2>
+<form id="placeForm" style="display:grid;gap:8px;max-width:520px;margin-bottom:16px">
+<input name="name" placeholder="Place name" required>
+<textarea name="description" placeholder="Description" rows="3" required></textarea>
+<input name="duration" placeholder="Duration, e.g. Two days One night" required>
+<input name="price" type="number" min="1" placeholder="Price per person" required>
+<input name="image" placeholder="Image link (https://...)">
+<label>or choose a picture (under 1 MB) <input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp,image/avif"></label>
+<textarea name="dates" placeholder="Travel dates, e.g. 2027-01-10, 2027-01-17" rows="3" required></textarea>
+<div><button id="savePlace">Add place</button> <button type="reset">Clear</button></div>
+</form>
+<div class="scroll"><table>
+<thead><tr><th>Image</th><th>Name</th><th>Price</th><th>Duration</th><th>Action</th></tr></thead>
+<tbody id="placeTable"></tbody>
+</table></div>
+</section>
+</main>
+<script src="../shared/app.js"></script>
+<script src="../shared/admin.js"></script>
+</body>
+</html>

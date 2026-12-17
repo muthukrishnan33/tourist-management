@@ -1,0 +1,257 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: url("./assets/wallpaper1.avif")
+                no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 90px;
+    background: rgba(190, 215, 220, 0.45);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    gap: 25px;
+}
+
+/* Logo */
+.logo {
+    width: 65px;
+    height: 65px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d5ff75;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: rgba(50, 75, 80, 0.45);
+    border-radius: 10px;
+    padding: 8px 15px;
+    gap: 15px;
+}
+
+.search-box span {
+    background: #dce9e9;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 18px;
+    width: 110px;
+}
+
+.search-box input::placeholder {
+    color: white;
+}
+
+/* Profile */
+.profile {
+    width: 65px;
+    height: 65px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+/* Login Container */
+.login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Glass Form */
+.login-form {
+    width: 460px;
+    padding: 35px 40px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.login-form h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.member {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 55px;
+}
+
+.member a {
+    color: #b6ff38;
+    text-decoration: none;
+    margin-left: 8px;
+}
+
+/* Input Fields */
+.input-group {
+    margin-bottom: 30px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.7);
+    outline: none;
+    color: white;
+    font-size: 18px;
+}
+
+.input-group input::placeholder {
+    color: white;
+    font-weight: bold;
+}
+
+/* Sign Up Button */
+.signup-btn {
+    width: 75%;
+    padding: 14px;
+    margin-top: 0;
+    background: #62a9dc;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background: #368bc9;
+    transform: translateY(-2px);
+}
+
+
+/* Mobile Menu Button */
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+
+    .navbar {
+        padding: 0 15px;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    .search-box input {
+        width: 65px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: 75px;
+    }
+
+    .logo, .profile {
+        width: 48px;
+        height: 48px;
+    }
+
+    .search-box {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        padding: 20px;
+        background: rgba(30, 60, 65, 0.9);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .login-form {
+        width: 100%;
+        max-width: 420px;
+        padding: 30px 25px;
+    }
+
+    .member {
+        margin-bottom: 40px;
+    }
+}

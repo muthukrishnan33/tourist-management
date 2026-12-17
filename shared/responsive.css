@@ -1,0 +1,17 @@
+/* Small screens: wrap the navbar and stack layouts */
+*, *::before, *::after { box-sizing: border-box; }
+img { max-width: 100%; }
+@media (max-width: 700px) {
+  .navbar { height: auto !important; flex-wrap: wrap; justify-content: space-between; padding: 10px 14px !important; gap: 10px; }
+  .nav-links { display: flex !important; position: static !important; order: 3; width: 100% !important; flex-direction: row !important; flex-wrap: wrap; justify-content: center; gap: 16px !important; background: transparent !important; }
+  .nav-links a { font-size: 16px !important; }
+  .menu-btn { display: none !important; }
+  .profile { width: 44px !important; height: 44px !important; }
+  .search-box { max-width: 75%; }
+  .search-box input { width: 100% !important; min-width: 0; }
+  .booking-container, .payment-content, .details { grid-template-columns: 1fr !important; }
+  .booking-container, .payment-content { margin: 20px auto !important; padding: 0 14px !important; }
+  .payment-container, .success-container, .login-form { max-width: 100% !important; }
+  .destination-card { width: 100% !important; max-width: 380px; }
+  .receipt-header, .action-buttons { flex-wrap: wrap; gap: 12px; }
+}

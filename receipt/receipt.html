@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payment Successful</title>
+
+    <link rel="stylesheet" href="receipt.css">
+<link rel="stylesheet" href="../shared/responsive.css">
+</head>
+
+<body>
+
+    <div class="success-container">
+
+        
+        <div class="success-header">
+
+            <div class="success-icon">✓</div>
+
+            <h1>Payment Successful!</h1>
+
+            <p>Your booking has been confirmed successfully.</p>
+
+            <span class="status">BOOKING CONFIRMED</span>
+
+        </div>
+
+
+        <!-- Receipt -->
+        <div class="receipt">
+
+            <div class="receipt-header">
+
+                <div>
+                    <h2>Booking Receipt</h2>
+                    <p>Thank you for booking with us!</p>
+                </div>
+
+                <div class="booking-id">
+                    <p>Booking ID</p>
+                    <h3>TRV2026001</h3>
+                </div>
+
+            </div>
+
+
+            <!-- Destination -->
+            <div class="destination">
+
+                <img src="assets/kodaikanal.webp"
+                     alt="Kodaikanal">
+
+                <div>
+                    <h3>Kodaikanal</h3>
+                    <p>2 Days / 1 Night</p>
+                    <p>2 Travellers</p>
+                </div>
+
+            </div>
+
+
+            <hr>
+
+
+            <!-- Travel Details -->
+            <h3 class="section-title">Travel Details</h3>
+
+            <div class="details">
+
+                <div class="detail-item">
+                    <span>Destination</span>
+                    <strong>Kodaikanal</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Travel Date</span>
+                    <strong>25 December 2026</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Number of Persons</span>
+                    <strong>2 Persons</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Duration</span>
+                    <strong>2 Days / 1 Night</strong>
+                </div>
+
+            </div>
+
+
+            <hr>
+
+
+            <!-- Payment Details -->
+            <h3 class="section-title">Payment Details</h3>
+
+            <div class="details">
+
+                <div class="detail-item">
+                    <span>Payment ID</span>
+                    <strong>PAY2026001</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Payment Method</span>
+                    <strong>UPI</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Payment Status</span>
+                    <strong class="paid">Paid</strong>
+                </div>
+
+            </div>
+
+
+            <hr>
+
+
+            <!-- Amount -->
+            <div class="amount-section">
+
+                <span>Total Amount Paid</span>
+
+                <h2>₹5,000</h2>
+
+            </div>
+
+
+            <div class="thank-you">
+                Thank you for choosing our Tourist Booking System!
+                <br>
+                Have a wonderful journey.
+            </div>
+
+        </div>
+
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+
+            <button class="download-btn" onclick="downloadReceipt()">
+                ↓ Download PDF Receipt
+            </button>
+
+            <button class="home-btn" onclick="goHome()">
+                Back to Home
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="../shared/app.js"></script>
+<script src="../shared/checkout.js"></script>
+
+</body>
+</html>

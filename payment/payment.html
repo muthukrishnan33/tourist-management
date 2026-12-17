@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+
+    <link rel="stylesheet" href="payment.css">
+<link rel="stylesheet" href="../shared/responsive.css">
+</head>
+
+<body>
+
+    <div class="payment-container">
+
+        <h1>Complete Your Payment</h1>
+        <p class="subtitle">Choose your preferred payment method</p>
+
+        <div class="payment-content">
+
+            <!-- Left Side: Payment Methods -->
+            <div class="payment-methods">
+
+                <h2>Payment Methods</h2>
+
+                <label class="method">
+                    <input type="radio" name="payment" value="UPI" checked>
+                    <span>📱</span>
+                    <div>
+                        <h3>UPI Payment</h3>
+                        <p>Google Pay, PhonePe, Paytm</p>
+                    </div>
+                </label>
+
+                <label class="method">
+                    <input type="radio" name="payment" value="Card">
+                    <span>💳</span>
+                    <div>
+                        <h3>Credit / Debit Card</h3>
+                        <p>Visa, Mastercard, RuPay</p>
+                    </div>
+                </label>
+
+                <label class="method">
+                    <input type="radio" name="payment" value="Net Banking">
+                    <span>🏦</span>
+                    <div>
+                        <h3>Net Banking</h3>
+                        <p>All major banks supported</p>
+                    </div>
+                </label>
+
+                <label class="method">
+                    <input type="radio" name="payment" value="Wallet">
+                    <span>👛</span>
+                    <div>
+                        <h3>Wallet</h3>
+                        <p>Paytm, Amazon Pay and more</p>
+                    </div>
+                </label>
+
+            </div>
+
+
+            <!-- Right Side: Booking Summary -->
+            <div class="booking-summary">
+
+                <h2>Booking Summary</h2>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmB8RHlihDTLWGCH_p7-N3ASc3Kg3heiHJc7pC5pwUgw&s=10"
+                     alt="Kodaikanal Destination"
+                     class="destination-img">
+
+                <h3>Kodaikanal</h3>
+                <p class="trip-duration">2 Days / 1 Night</p>
+
+                <hr>
+
+                <div class="summary-row">
+                    <span>Travel Date</span>
+                    <span>25 Dec 2026</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Number of Persons</span>
+                    <span>2 Persons</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Price per Person</span>
+                    <span>₹2,500</span>
+                </div>
+
+                <hr>
+
+                <div class="total-row">
+                    <span>Total Amount</span>
+                    <span>₹5,000</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Payment Button -->
+        <div class="payment-footer">
+
+            <button type="button" id="payNow">
+                Pay Now ₹5,000
+            </button>
+
+            <p>🔒 Your booking information is protected</p>
+
+        </div>
+
+    </div>
+
+    <script src="../shared/app.js"></script>
+<script src="../shared/checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    display: flex;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background-color: #6a1a69;
+    color: white;
+    padding: 25px 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #7d307c;
+}
+
+.main-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    padding: 30px;
+}
+
+/* Topbar */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    color: #172b4d;
+}
+
+.topbar p {
+    color: #666;
+}
+
+/* Summary Cards */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    
+}
+
+.card h3 {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #172b4d;
+}
+
+/* Booking Section */
+
+.booking-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.booking-section h2 {
+    margin-bottom: 20px;
+    color: #172b4d;
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f4f6f9;
+    color: #172b4d;
+}
+
+td {
+    color: #806565;
+}
+
+
+/* Filters and small screens */
+#filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+#placeForm input, #placeForm textarea, #placeForm button, #filters > *, .booking-section button, td select { padding: 8px; }
+.scroll { overflow-x: auto; }
+@media (max-width: 800px) {
+  .sidebar { position: static; width: auto; height: auto; }
+  .sidebar nav { display: flex; flex-wrap: wrap; }
+  .main-content { margin-left: 0; width: auto; padding: 16px; }
+  body { display: block; }
+  .summary-cards { grid-template-columns: repeat(2, 1fr); }
+}
